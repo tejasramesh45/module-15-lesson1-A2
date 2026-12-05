@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+      var choise = prompt("Welcome to perimeter calculator. \n Please enter your choice.\n1.Perimeter of rectangle. \n2.Perimeter of Triganle.\n3.Perimeter of circle . \n4.Perimeter of parallelogram");
+      if (choise =='1') {
+        var l = prompt ('Enter the length')
+        var b = prompt ('Enter the breath')
+        var result = 2 * (Number(l) + Number(b))
+        alert('The perimeter is' + result)
+      }  
+      if (choise == '2') {
+        var s1 = prompt ('Enter the side 1')
+        var s2 = prompt ('Enter the side 2')
+        var s3 = prompt ('Enter the side 3')
+        var result = Number(s1) + Number(s2) + Number(s3)
+        alert('The Perimeter is' + result)
+      }
+      if (choise == '3') {
+        var r = prompt ('Enter the radius')
+        var result = 2 * 3.14 * Number(r)
+        alert('The Perimeter is' + result)
+      } 
+      if (choise == '4') {
+        var s1 = prompt ('Enter the side 1')
+        var s2 = prompt ('Enter the side 2')
+        var s3 = prompt ('Enter the side 3')
+        var s4 = prompt ('Enter the side 4')
+        var result = Number(s1) + Number(s2) + Number(s3) + Number(s4)
+        alert('The Perimeter is' + result)
+      } 
+    </script>
+</body>
+</html>
